@@ -1,0 +1,29 @@
+# 빌드 결과물
+*.exe
+*.pdb
+bin/
+obj/
+build/
+dist/
+
+# 외부 라이브러리 바이너리 (README의 설치 방법대로 직접 받기)
+*.dll
+*.ax
+LICENSE-DirectShowLib.txt
+LICENSE-MPCVR.txt
+
+# 실행 중 생성되는 파일
+capture-formats.txt
+*.log
+*.backup.exe
+
+# 개인 작업 메모 / 도구 설정
+CLAUDE.md
+.claude/
+
+# 캐시·임시 파일
+*.tmp
+*.bak
+Thumbs.db
+desktop.ini
+.vs/
